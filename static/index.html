@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多线程网络服务器 - 静态文件示例</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>多线程网络服务器</h1>
+            <p>高性能C语言网络服务器框架</p>
+        </header>
+        
+        <main>
+            <section class="feature-section">
+                <h2>核心特性</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h3>epoll I/O模型</h3>
+                        <p>基于Linux epoll的高效事件驱动I/O模型，支持大量并发连接</p>
+                    </div>
+                    <div class="feature">
+                        <h3>多线程处理</h3>
+                        <p>动态线程池设计，优化线程同步机制，提升处理能力</p>
+                    </div>
+                    <div class="feature">
+                        <h3>HTTP协议支持</h3>
+                        <p>完整的HTTP/1.1协议解析，支持GET、POST、HEAD等方法</p>
+                    </div>
+                    <div class="feature">
+                        <h3>静态文件服务</h3>
+                        <p>高效的静态文件访问，支持多种MIME类型</p>
+                    </div>
+                    <div class="feature">
+                        <h3>长连接支持</h3>
+                        <p>HTTP Keep-Alive连接，减少连接开销</p>
+                    </div>
+                    <div class="feature">
+                        <h3>内存管理</h3>
+                        <p>优化的内存分配和释放策略，防止内存泄漏</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="api-section">
+                <h2>API接口</h2>
+                <div class="api-examples">
+                    <div class="api-example">
+                        <h3>服务器状态</h3>
+                        <code>GET /api/status</code>
+                        <p>获取服务器运行状态和统计信息</p>
+                        <button onclick="getStatus()">测试API</button>
+                        <pre id="status-result"></pre>
+                    </div>
+                    
+                    <div class="api-example">
+                        <h3>回显服务</h3>
+                        <code>GET /api/echo?msg=hello</code>
+                        <p>回显发送的消息</p>
+                        <input type="text" id="echo-input" placeholder="输入消息" value="Hello, Server!">
+                        <button onclick="sendEcho()">发送</button>
+                        <pre id="echo-result"></pre>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="performance-section">
+                <h2>性能测试</h2>
+                <div class="test-controls">
+                    <button onclick="startLoadTest()">开始压力测试</button>
+                    <button onclick="stopLoadTest()">停止测试</button>
+                    <span id="test-status">未开始</span>
+                </div>
+                <div class="test-results">
+                    <div class="metric">
+                        <span class="label">请求数:</span>
+                        <span id="request-count">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="label">成功率:</span>
+                        <span id="success-rate">0%</span>
+                    </div>
+                    <div class="metric">
+                        <span class="label">平均响应时间:</span>
+                        <span id="avg-response-time">0ms</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 多线程网络服务器框架</p>
+        </footer>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
